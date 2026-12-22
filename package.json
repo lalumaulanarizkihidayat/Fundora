@@ -1,0 +1,29 @@
+{
+  "name": "fundora",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fundora — Decentralized Crowdfunding Platform on Ethereum",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "chain": "npm --workspace @fundora/contracts run chain",
+    "contracts:compile": "npm --workspace @fundora/contracts run compile",
+    "contracts:test": "npm --workspace @fundora/contracts run test",
+    "contracts:coverage": "npm --workspace @fundora/contracts run coverage",
+    "contracts:deploy:local": "npm --workspace @fundora/contracts run deploy:local",
+    "contracts:seed:local": "npm --workspace @fundora/contracts run seed:local",
+    "contracts:time-travel:local": "npm --workspace @fundora/contracts run time-travel:local",
+    "contracts:deploy:sepolia": "npm --workspace @fundora/contracts run deploy:sepolia",
+    "web:dev": "npm --workspace @fundora/web run dev",
+    "web:build": "npm --workspace @fundora/web run build",
+    "web:test": "npm --workspace @fundora/web run test",
+    "lint": "npm --workspace @fundora/contracts run lint && npm --workspace @fundora/web run lint"
+  },
+  "overrides": {
+    "lodash": "4.18.1",
+    "tmp": "0.2.7",
+    "serialize-javascript": "7.1.6"
+  }
+}
